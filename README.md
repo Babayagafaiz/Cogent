@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # cogent
 
 
@@ -328,3 +329,6 @@ provider and agent suites exercise the live APIs.
   runs predictable and bounds cost.
 - **Adding a provider** means implementing one `complete()` generator that emits
   `StreamEvent`s; nothing else in the system changes.
+=======
+# College-minor-project
+>>>>>>> 61a4c4615a4e24e57ed12ea629542a6e354f7d29
